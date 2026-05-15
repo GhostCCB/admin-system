@@ -1,0 +1,25 @@
+/* 统一盒模型 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 页面基础样式初始化 */
+body {
+  margin: 0;
+  padding: 0;
+  color: #333;
+  font-size: 14px;
+}
+
+/* 链接样式初始化 */
+a {
+  text-decoration: none;
+}
+
+.card {
+  background-color: white;
+  padding: 10px; border-radius: 5px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, .12);
+}

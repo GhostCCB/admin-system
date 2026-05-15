@@ -1,0 +1,10 @@
+@forward "element-plus/theme-chalk/src/common/var.scss" with (
+    $colors: (
+        "primary": ("base": #2c82ff),// 主要颜色
+        "success": ("base": #31bf00),// 成功颜色
+        "warning": ("base": #ffadee),// 警告颜色
+        "danger": ("base": #e52f2f),// 危险颜色
+        "info": ("base": #8055ff),// 信息颜色
+    )
+);
+@import "element-plus/theme-chalk/src/index.scss";
